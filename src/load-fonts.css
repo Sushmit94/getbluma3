@@ -1,0 +1,24 @@
+/**
+ * @font-face declarations for Poppins
+ *
+ * These declarations ensure fonts are available during:
+ * 1. Remotion Studio development
+ * 2. Local rendering
+ * 3. Lambda rendering (with delayRender in load-fonts.ts)
+ */
+
+@font-face {
+  font-family: "Poppins";
+  src: url("../public/fonts/Poppins/Poppins-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: block; /* Prevents FOUT (Flash of Unstyled Text) */
+}
+
+@font-face {
+  font-family: "Poppins";
+  src: url("../public/fonts/Poppins/Poppins-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: block;
+}
