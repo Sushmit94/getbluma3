@@ -7,10 +7,13 @@
 import "./index.css";
 import "./load-fonts.css";
 import { Composition } from "remotion";
+
 import {
-  MyFirstComposition,
-  myFirstCompositionSchema,
-} from "./compositions/MyFirstComposition";
+  TiktokSlideshow,
+  calculateTiktokSlideshowMetadata,
+  tiktokSlideshowSchema,
+} from "./compositions/MyFirstComposition/TiktokSlideshow";
+import { defaultTiktokSlideshowProps } from "./compositions/MyFirstComposition/TiktokSlideshow.schema";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -20,7 +23,7 @@ export const RemotionRoot: React.FC = () => {
           - Portrait format (1080x1920) for TikTok/Reels
           - 5 seconds at 30fps (150 frames)
           ============================================ */}
-      <Composition
+      {/* <Composition
         id="MyFirstComposition"
         component={MyFirstComposition}
         durationInFrames={150} // 5 seconds at 30fps
@@ -34,6 +37,20 @@ export const RemotionRoot: React.FC = () => {
           backgroundColor: "#1a1a1a",
           textColor: "#ffffff",
         }}
+      /> */}
+
+      {/* ============================================
+          TikTok Slideshow
+          - Portrait format (1080x1920) for TikTok/Reels
+          - 12 seconds at 30fps (360 frames for 6 slides)
+          - 2 seconds per slide with slide transitions
+          ============================================ */}
+      <Composition
+        id="TiktokSlideshow"
+        component={TiktokSlideshow}
+        calculateMetadata={calculateTiktokSlideshowMetadata}
+        schema={tiktokSlideshowSchema}
+        defaultProps={defaultTiktokSlideshowProps}
       />
 
       {/* ============================================

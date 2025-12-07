@@ -1,11 +1,16 @@
 /**
- * Barrel export for MyFirstComposition
+ * Barrel export for TikTok Slideshow
  *
  * This pattern allows clean imports:
- * import { MyFirstComposition, myFirstCompositionSchema } from './compositions/MyFirstComposition';
+ * import { TiktokSlideshow, tiktokSlideshowSchema, calculateTiktokSlideshowMetadata } from './compositions/MyFirstComposition/TiktokSlideshow';
  */
-export { MyFirstComposition } from "./MyFirstComposition";
+export { 
+  TiktokSlideshow,
+  calculateTiktokSlideshowMetadata,
+  tiktokSlideshowSchema,
+} from "./TiktokSlideshow";
+
 export {
-  myFirstCompositionSchema,
-  type MyFirstCompositionProps,
-} from "./MyFirstComposition.schema";
+  defaultTiktokSlideshowProps,
+  type TiktokSlideshowProps,
+} from "./TiktokSlideshow.schema";
